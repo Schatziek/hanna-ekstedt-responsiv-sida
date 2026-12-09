@@ -26,80 +26,93 @@
 
   <!-- Header -->
   <header>
-
+    <img src="img/headerpic.jpg" alt="Smiling person looking into the camera" width="531" height="535">
+    <h1>Hanna Ekstedt</h1>
+    <p>
+      Jag är en positiv och kreativ person med mycket energi och en drivkraft att få andra att må bra. Jag har goda kunskaper
+      i digital illustration och grafisk design. Jag är lättlärd och har ett bra tempo i arbetet. Min kommunikationsförmåga är
+      mycket god då jag älskar att träffa nya människor. Mina kollegor och vänner beskriver mig som en bra lyssnare, glad och
+      påhittig.
+    </p>
   </header>
 
-  <img src="img/headerpic.jpg" alt="Smiling person looking into the camera" width="531" height="535">
-  <h1>Hanna Ekstedt</h1>
-  <p>
-    Jag är en positiv och kreativ person med mycket energi och en drivkraft att få andra att må bra. Jag har goda kunskaper
-    i digital illustration och grafisk design. Jag är lättlärd och har ett bra tempo i arbetet. Min kommunikationsförmåga är
-    mycket god då jag älskar att träffa nya människor. Mina kollegor och vänner beskriver mig som en bra lyssnare, glad och
-    påhittig.
-  </p>
+  <main>
+    <section class="projekt">
 
-  <h2>Projekt</h2>
+      <h2>Projekt</h2>
 
-  <img src="img/harapalb.jpg" alt="Startsida av appen Harap Alb House of stories med en illustration av en sagolik karta." width="1080"    height="2400">
-  
-  <h3>Harap Alb House of Stories</h3>
-  <p>
-    Som examensprojekt samarbetade jag med Harap Alb House of Stories som är ett projekt för en rumänsk variant av
-    Junibacken. Jag skapade en karta för att konceptualisera projektets områden och en app för att visualisera och informera
-    om Harap Alb House of Stories
-  </p>
+      <article class="project-card">
+        <img src="img/harapalb.jpg" alt="Startsida av appen Harap Alb House of stories med en illustration av en sagolik karta." width="1080"    height="2400">
+      
+        <h3>Harap Alb House of Stories</h3>
+        <p>
+          Som examensprojekt samarbetade jag med Harap Alb House of Stories som är ett projekt för en rumänsk variant av
+          Junibacken. Jag skapade en karta för att konceptualisera projektets områden och en app för att visualisera och informera
+          om Harap Alb House of Stories
+        </p>
+      </article>
 
-  <img src="img/sjogarden.jpg" alt="3D-modell av Sjögården, en byggnad som var planerad att byggas vid Skoklosters slott." width="1325" height="773">
-  <h4>Sjögården</h4>
-  <p>
-    Det sista projektet under termin VT23 var att skapa en 3D-modell av Sjögården, en byggnad som var planerad att byggas
-    vid Skoklosters slott. 3D-modellen skapades i Blender och utgår ifrån de gamla ritningarna av Sjögården.
-  </p>
+      <article class="project-card">
+        <img src="img/sjogarden.jpg" alt="3D-modell av Sjögården, en byggnad som var planerad att byggas vid Skoklosters slott." width="1325" height="773">
+        <h3>Sjögården</h3>
+        <p>
+          Det sista projektet under termin VT23 var att skapa en 3D-modell av Sjögården, en byggnad som var planerad att byggas
+          vid Skoklosters slott. 3D-modellen skapades i Blender och utgår ifrån de gamla ritningarna av Sjögården.
+        </p>
+      </article>
 
-  <img src="img/fox.jpg" alt="En illustrerad bild av en glad räv i gul skyddshjälm." width="397" height="441">
-  <h5>Personlig avatar</h5>
-  <p>
-    Jag skapade en avatar till en vän för att representera hen i videor på Youtube. Avataren är en injengörsräv.
-  </p>
+      <article class="project-card">
+        <img src="img/fox.jpg" alt="En illustrerad bild av en glad räv i gul skyddshjälm." width="397" height="441">
+        <h3>Personlig avatar</h3>
+        <p>
+          Jag skapade en avatar till en vän för att representera hen i videor på Youtube. Avataren är en injengörsräv.
+        </p>
+      </article>
 
-  <h6>Kontakta mig</h6>
-  <p>Selmedalsvägen 2 129 36 Hägersten</p>
-  <a href="tel:+46722030221">072 203 0221</a>
-  <p>ekstdhanna@gmail.com</p>
+    </section>
 
-  <h7>Kontaktformulär</h7>
-  <form>
-    <label for="fname">Förnamn</label>
-    <input type="text" id="fname" name="fname">
+    <section class="kontakt">
+      <h2>Kontakta mig</h2>
+      <p>Selmedalsvägen 2 129 36 Hägersten</p>
+      <a href="tel:+46722030221">072 203 0221</a>
+      <p>ekstdhanna@gmail.com</p>
 
-    <label for="lname">Efternamn</label>
-    <input type="text" id="lname" name="lname">
+      <h3>Kontaktformulär</h3>
 
-    <label for="email">E-post</label>
-    <input type="email" id="email" name="email">
+      <form>
+        <label for="fname">Förnamn</label>
+        <input type="text" id="fname" name="fname">
 
-    <label for="syfte">Syfte med kontakten</label>
-    <select id="syfte" name="syfte">
-      <option value="fraga">Fråga</option>
-      <option value="forslag">Förslag</option>
-      <option value="annat">Annat</option>
-    </select>
+        <label for="lname">Efternamn</label>
+        <input type="text" id="lname" name="lname">
 
-    <label for="message">Meddelande</label>
-    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        <label for="email">E-post</label>
+        <input type="email" id="email" name="email">
 
-    <p>Vill du bli kontaktad?</p>
-    <label for="ja">Ja</label>
-    <input type="radio" id="ja" name="svar" value="ja">
-    <label for="nej">Nej</label>
-    <input type="radio" id="nej" name="svar" value="nej">
+        <label for="syfte">Syfte med kontakten</label>
+        <select id="syfte" name="syfte">
+          <option value="fraga">Fråga</option>
+          <option value="forslag">Förslag</option>
+          <option value="annat">Annat</option>
+        </select>
 
-    <input type="checkbox" id="lista" name="lista" value="Bike">
-    <label for="lista"> Jag vill bli tillagd i e-postlistan</label>
+        <label for="message">Meddelande</label>
+        <textarea id="message" name="message" rows="4" cols="40"></textarea>
 
-    <input type="submit" value="Skicka">
+        <p>Vill du bli kontaktad?</p>
+        <label for="ja">Ja</label>
+        <input type="radio" id="ja" name="svar" value="ja">
+        <label for="nej">Nej</label>
+        <input type="radio" id="nej" name="svar" value="nej">
 
-  </form>
+        <input type="checkbox" id="lista" name="lista" value="Bike">
+        <label for="lista"> Jag vill bli tillagd i e-postlistan</label>
+
+        <input type="submit" value="Skicka">
+      </form>
+    </section>  
+  </main>
+
   <script src="js/app.js"></script>
 
 </body>
