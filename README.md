@@ -8,3 +8,4 @@ Inlämningsuppgift av en responsiv sida gjord av Hanna Ekstedt
 - Skapade repository från [HTML5 Boilerplate](https://html5boilerplate.com/)
 - Lade in alla HTML-element som ska finnas på startsidan.
 - Skapade en README fil
+- Lade in alla HTML-element för formulären
